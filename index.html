@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Unique Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <h1>⏳Stopwatch </h1>
+    <p id="quote">Make every second count.</p>
+
+    <div class="circle">
+        <svg>
+            <circle cx="110" cy="110" r="100"></circle>
+            <circle cx="110" cy="110" r="100" id="progress"></circle>
+        </svg>
+
+        <div class="time" id="display">00:00:00:00</div>
+    </div>
+
+    <div class="controls">
+        <button onclick="start()">Start</button>
+        <button onclick="pause()">Pause</button>
+        <button onclick="reset()">Reset</button>
+        <button onclick="lap()">Lap</button>
+    </div>
+
+    <div class="laps-box">
+        <h3>⏱ Laps</h3>
+        <ul id="laps"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
